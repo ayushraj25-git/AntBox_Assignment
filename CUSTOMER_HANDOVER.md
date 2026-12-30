@@ -101,7 +101,7 @@ The following improvements require coordination with SwiftShip's IT and ERP team
 - Review the first month's results with SwiftShip management.
 - Agree on improvements for the next reporting cycle.
 
-## 5. Operational Runbook
+## 4. Operational Runbook
 
 ### Scenario A – Carrier Tracking Feed Goes Down
 
@@ -138,7 +138,7 @@ The following improvements require coordination with SwiftShip's IT and ERP team
 
 If the issue cannot be resolved by the operations team, escalate it to SwiftShip IT or the relevant carrier integration team with the affected record IDs, timestamps, and error details.
 
-## 6. Success Metrics – First 30 Days
+## 5. Success Metrics – First 30 Days
 
 SwiftShip Operations should review the following KPIs weekly and at the end of the first 30 days.
 
