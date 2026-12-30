@@ -104,7 +104,7 @@ streamlit run dashboard.py
 python -m pytest -v
 ```
 
-**Latest test result: 6 passed.**
+**Latest test result: 8 passed.**
 
 ## Financial Reporting Note
 

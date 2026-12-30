@@ -17,7 +17,7 @@ The current system has identified:
 - 241 tracking events processed.
 - 61 invoices processed.
 - 7 records quarantined for data-quality issues.
-- 57 exception records detected across four exception categories.
+- 66 exception records detected across four exception categories.
 
 The system currently provides visibility into SLA breaches, billing overcharges, stalled shipments, and orphan or conflicting records.
 
@@ -30,7 +30,7 @@ The exception detection pipeline identified the following issues:
 | SLA Breach | 35 | $108,190.50 |
 | Billing Overcharge | 12 | $1,408.00 |
 | Stalled Shipment | 5 | $0.00 |
-| Orphan / Conflict | 5 | $250.00 |
+| Orphan / Conflict | 14 | $250.00 |
 
 ### Biggest Areas of Concern
 
