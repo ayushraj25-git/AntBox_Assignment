@@ -1,4 +1,3 @@
-
 from datetime import datetime, timedelta
 from decimal import Decimal
 from types import SimpleNamespace
@@ -56,13 +55,15 @@ def make_invoice(
     invoice_id="INV001",
     order_id="ORD001",
     billed_amount="150",
-    currency="USD"
+    currency="USD",
+    invoice_date=None
 ):
     return SimpleNamespace(
         invoice_id=invoice_id,
         order_id=order_id,
         billed_amount=Decimal(billed_amount),
-        currency=currency
+        currency=currency,
+        invoice_date=invoice_date or datetime(2026, 12, 18)
     )
 
 
@@ -222,3 +223,65 @@ def test_overdue_order_without_tracking_detected():
     assert db.records[0].dollar_impact == Decimal("2000.00")
     assert "no tracking events were found" in db.records[0].description
 
+
+# TEST 7: Duplicate shipment invoice detection
+def test_duplicate_invoice_detected():
+
+    db = FakeDB()
+
+    order = make_order()
+
+    invoice1 = make_invoice(
+        invoice_id="INV001",
+        billed_amount="100",
+        invoice_date=datetime(2026, 12, 18)
+    )
+
+    invoice2 = make_invoice(
+        invoice_id="INV002",
+        billed_amount="150",
+        invoice_date=datetime(2026, 12, 19)
+    )
+
+    count = detect_billing_overcharges(
+        db,
+        [order],
+        [invoice1, invoice2]
+    )
+
+    assert count == 1
+    assert db.records[0].exception_type == "Billing Overcharge"
+    assert db.records[0].dollar_impact == Decimal("150.00")
+    assert "duplicate" in db.records[0].description.lower()
+
+
+# TEST 8: Contradictory tracking status detection
+def test_contradictory_tracking_status_detected():
+
+    db = FakeDB()
+
+    order = make_order()
+
+    delivered_event = make_event(
+        event_id="EVT001",
+        status="Delivered",
+        event_time=datetime(2026, 12, 20)
+    )
+
+    transit_event = make_event(
+        event_id="EVT002",
+        status="InTransit",
+        event_time=datetime(2026, 12, 21)
+    )
+
+    count = detect_orphans_and_conflicts(
+        db,
+        [order],
+        [delivered_event, transit_event],
+        []
+    )
+
+    assert count == 1
+    assert db.records[0].exception_type == "Orphan/Conflict"
+    assert db.records[0].order_id == "ORD001"
+    assert "conflict" in db.records[0].description.lower()
