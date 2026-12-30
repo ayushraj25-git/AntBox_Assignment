@@ -1,0 +1,436 @@
+[
+    {
+        "invoice_id": "INV001",
+        "order_id": "ORD001",
+        "billed_amount": "429",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV002",
+        "order_id": "ORD002",
+        "billed_amount": "352",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV003",
+        "order_id": "ORD003",
+        "billed_amount": "308",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV004",
+        "order_id": "ORD004",
+        "billed_amount": "464",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV005",
+        "order_id": "ORD005",
+        "billed_amount": "210.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV006",
+        "order_id": "ORD006",
+        "billed_amount": "483",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV007",
+        "order_id": "ORD007",
+        "billed_amount": "90",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV008",
+        "order_id": "ORD008",
+        "billed_amount": "445",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV009",
+        "order_id": "ORD009",
+        "billed_amount": "282",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV010",
+        "order_id": "ORD010",
+        "billed_amount": "459.00",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV011",
+        "order_id": "ORD011",
+        "billed_amount": "188",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV012",
+        "order_id": "ORD012",
+        "billed_amount": "255",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV013",
+        "order_id": "ORD013",
+        "billed_amount": "385",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV014",
+        "order_id": "ORD014",
+        "billed_amount": "176",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV015",
+        "order_id": "ORD015",
+        "billed_amount": "212.00",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV016",
+        "order_id": "ORD016",
+        "billed_amount": "371",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV017",
+        "order_id": "ORD017",
+        "billed_amount": "320",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV018",
+        "order_id": "ORD018",
+        "billed_amount": "107",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV019",
+        "order_id": "ORD019",
+        "billed_amount": "306",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV020",
+        "order_id": "ORD020",
+        "billed_amount": "291.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV021",
+        "order_id": "ORD021",
+        "billed_amount": "235",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV022",
+        "order_id": "ORD022",
+        "billed_amount": "424",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV023",
+        "order_id": "ORD023",
+        "billed_amount": "185",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV024",
+        "order_id": "ORD024",
+        "billed_amount": "254",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV025",
+        "order_id": "ORD025",
+        "billed_amount": "132.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV026",
+        "order_id": "ORD026",
+        "billed_amount": "86",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV027",
+        "order_id": "ORD027",
+        "billed_amount": "313",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV028",
+        "order_id": "ORD028",
+        "billed_amount": "174",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV029",
+        "order_id": "ORD029",
+        "billed_amount": "231",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV030",
+        "order_id": "ORD030",
+        "billed_amount": "306.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV031",
+        "order_id": "ORD031",
+        "billed_amount": "121",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV032",
+        "order_id": "ORD032",
+        "billed_amount": "276",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV033",
+        "order_id": "ORD033",
+        "billed_amount": "258",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV034",
+        "order_id": "ORD034",
+        "billed_amount": "244",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV035",
+        "order_id": "ORD035",
+        "billed_amount": "456.00",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV036",
+        "order_id": "ORD036",
+        "billed_amount": "346",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV037",
+        "order_id": "ORD037",
+        "billed_amount": "307",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV038",
+        "order_id": "ORD038",
+        "billed_amount": "85",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV039",
+        "order_id": "ORD039",
+        "billed_amount": "367",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV040",
+        "order_id": "ORD040",
+        "billed_amount": "222.00",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV041",
+        "order_id": "ORD041",
+        "billed_amount": "211",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV042",
+        "order_id": "ORD042",
+        "billed_amount": "325",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV043",
+        "order_id": "ORD043",
+        "billed_amount": "239",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV044",
+        "order_id": "ORD044",
+        "billed_amount": "391",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV045",
+        "order_id": "ORD045",
+        "billed_amount": "480.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV046",
+        "order_id": "ORD046",
+        "billed_amount": "154",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV047",
+        "order_id": "ORD047",
+        "billed_amount": "474",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV048",
+        "order_id": "ORD048",
+        "billed_amount": "132",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV049",
+        "order_id": "ORD049",
+        "billed_amount": "329",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV050",
+        "order_id": "ORD050",
+        "billed_amount": "257.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV051",
+        "order_id": "ORD051",
+        "billed_amount": "231",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV052",
+        "order_id": "ORD052",
+        "billed_amount": "62",
+        "currency": "EUR",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV053",
+        "order_id": "ORD053",
+        "billed_amount": "131",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV054",
+        "order_id": "ORD054",
+        "billed_amount": "468",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV055",
+        "order_id": "ORD055",
+        "billed_amount": "437.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV056",
+        "order_id": "ORD056",
+        "billed_amount": "229",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV057",
+        "order_id": "ORD057",
+        "billed_amount": "141",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV058",
+        "order_id": "ORD058",
+        "billed_amount": "423",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV059",
+        "order_id": "ORD059",
+        "billed_amount": "72",
+        "currency": "$",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV060",
+        "order_id": "ORD060",
+        "billed_amount": "440.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV001",
+        "order_id": "ORD001",
+        "billed_amount": "429",
+        "currency": "USD",
+        "invoice_date": "2026-12-25"
+    },
+    {
+        "invoice_id": "INV_ORPHAN_001",
+        "order_id": "ORD999",
+        "billed_amount": "250.00",
+        "currency": "USD",
+        "invoice_date": "25/12/2026"
+    }
+]
